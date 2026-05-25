@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#4e54c8"/>
+      <stop offset="100%" stop-color="#8f94fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="60" fill="url(#grad)" rx="12"/>
+  <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Inter,Helvetica,Arial,sans-serif" font-size="28" fill="#fff" font-weight="600">
+    HotelX
+  </text>
+</svg>
