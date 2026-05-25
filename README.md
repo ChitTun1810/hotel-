@@ -66,7 +66,7 @@ hotel/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/hotel.git
+git clone https://github.com/ChitTun1810/hotel-
 cd hotel
 ```
 
